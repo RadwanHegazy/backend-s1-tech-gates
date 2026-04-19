@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO App</title>
+</head>
+<body>
+
+    <h1>Welcome To my todo application</h1>
+    
+    <form action="/" method="POST">
+        <input type="text" name="task_name" placeholder="Please Enter The Task Name">
+        <button type="submit">Submit</button>
+    </form>
+
+    <h1>List Of Tasks</h1>
+
+    {% for task in tasks %}
+        <ol>{{task.1}} | <small>ID : {{task.0}}</small></ol>
+    {% endfor %}
+
+</body>
+</html>
